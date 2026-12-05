@@ -3,13 +3,13 @@
   "topic": "aip479cert",
   "notified": true,
   "last_check": {
-    "checked_at": "2026-12-05T11:01:25.906809+00:00",
-    "run_url": "https://github.com/ogd1295a-byte/cloude/actions/runs/47512293800",
+    "checked_at": "2026-12-05T19:27:16.259977+00:00",
+    "run_url": "https://github.com/ogd1295a-byte/cloude/actions/runs/47559668524",
     "run_attempt": "1",
-    "status": "已可領取證書",
-    "result": "success",
+    "status": null,
+    "result": "error",
     "notified_this_run": false,
-    "error": null
+    "error": "<urlopen error timed out>"
   },
   "notified_at": "2026-09-30T07:08:58.064782+00:00"
 }
