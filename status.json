@@ -3,8 +3,8 @@
   "topic": "aip479cert",
   "notified": true,
   "last_check": {
-    "checked_at": "2026-12-21T09:27:41.543410+00:00",
-    "run_url": "https://github.com/ogd1295a-byte/cloude/actions/runs/50769966166",
+    "checked_at": "2026-12-21T19:19:49.231340+00:00",
+    "run_url": "https://github.com/ogd1295a-byte/cloude/actions/runs/50879080527",
     "run_attempt": "1",
     "status": "已可領取證書",
     "result": "success",
